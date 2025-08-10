@@ -1,0 +1,75 @@
+/* NAV ocupa todo el ancho */
+.navbar {
+  width: 100%;
+  background-color: black;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* CONTENEDOR CENTRAL: no se desborda, se centra */
+.navbar-container {
+  max-width: 100%;
+  margin: 0 auto; /* centra horizontalmente */
+  padding: 1rem 1rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  margin-right: 2rem;
+  text-decoration: none;
+}
+
+.logo-img {
+  height: 40px;
+  object-fit: contain;
+}
+
+
+/* Pantallas chicas: todo centrado */
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column; /* Logo arriba, links abajo */
+    align-items: center;    /* Centrar horizontalmente */
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .navbar-links {
+    justify-content: center; /* Links centrados */
+  }
+
+  .navbar-logo {
+    transform: translateX(15px); /* Mueve 20px a la derecha */
+  }
+}
+
+.navbar-links {
+  display: flex;
+  justify-content: flex-end; /* Alinea a la derecha dentro del contenedor */
+  gap: 2rem; /* Menor separación entre los links */
+  flex-wrap: wrap;
+  font-family: "Roboto", sans-serif;
+  font-weight: 100;
+}
+
+.navbar-link {
+  color: rgba(255, 255, 255, 0.473);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar-link:hover {
+  color: white;
+  transform: scale(1.1);
+}
+
